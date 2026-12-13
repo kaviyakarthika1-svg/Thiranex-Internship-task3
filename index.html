@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A simple task management application">
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <main class="container">
+        <header>
+            <h1>My Task Manager</h1>
+            <p>Organize your daily tasks easily</p>
+        </header>
+
+        <form id="task-form">
+            <label for="task-input">Enter your task</label>
+            <div class="input-group">
+                <input
+                    type="text"
+                    id="task-input"
+                    placeholder="What needs to be done?"
+                    required
+                >
+                <button type="submit">Add Task</button>
+            </div>
+        </form>
+
+        <section class="task-section" aria-labelledby="task-heading">
+            <h2 id="task-heading">My Tasks</h2>
+
+            <nav class="filters" aria-label="Filter tasks">
+                <button type="button" class="filter-btn active" data-filter="all">
+                    All
+                </button>
+                <button type="button" class="filter-btn" data-filter="active">
+                    Active
+                </button>
+                <button type="button" class="filter-btn" data-filter="completed">
+                    Completed
+                </button>
+            </nav>
+
+            <ul id="task-list" aria-label="Task list"></ul>
+
+            <p id="task-count" aria-live="polite">0 tasks remaining</p>
+        </section>
+    </main>
+
+</body>
+</html>
